@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T06:36:39.827381+00:00",
+  "generated_at": "2026-12-02T03:35:27.460365+00:00",
   "keywords": [
     "marketing",
     "communications",
@@ -38,8 +38,8 @@
     },
     {
       "name": "tebra",
-      "found": 10,
-      "matched": 7,
+      "found": 11,
+      "matched": 8,
       "error": null,
       "jobs": [
         {
@@ -77,6 +77,12 @@
           "location": "United States - Remote",
           "url": "https://job-boards.greenhouse.io/tebra/jobs/4754088005",
           "posted_date": "2026-11-24T16:41:11-05:00"
+        },
+        {
+          "title": "Senior Software Engineer",
+          "location": "United States - Remote",
+          "url": "https://job-boards.greenhouse.io/tebra/jobs/4759623005",
+          "posted_date": "2026-12-01T16:50:11-05:00"
         },
         {
           "title": "Staff Software Engineer, AI Engineering",
@@ -196,7 +202,7 @@
     },
     {
       "name": "knowbe4",
-      "found": 56,
+      "found": 53,
       "matched": 8,
       "error": null,
       "jobs": [
@@ -210,7 +216,7 @@
           "title": "HR Business Partner (Remote)",
           "location": "Remote",
           "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8801211002",
-          "posted_date": "2026-11-25T17:05:01-05:00"
+          "posted_date": "2026-12-01T13:54:34-05:00"
         },
         {
           "title": "Sales Engineer (LATAM) (Remote)",
@@ -299,6 +305,13 @@
       "location": "United States - Remote",
       "url": "https://job-boards.greenhouse.io/tebra/jobs/4754088005",
       "posted_date": "2026-11-24T16:41:11-05:00",
+      "source": "tebra"
+    },
+    {
+      "title": "Senior Software Engineer",
+      "location": "United States - Remote",
+      "url": "https://job-boards.greenhouse.io/tebra/jobs/4759623005",
+      "posted_date": "2026-12-01T16:50:11-05:00",
       "source": "tebra"
     },
     {
@@ -410,7 +423,7 @@
       "title": "HR Business Partner (Remote)",
       "location": "Remote",
       "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8801211002",
-      "posted_date": "2026-11-25T17:05:01-05:00",
+      "posted_date": "2026-12-01T13:54:34-05:00",
       "source": "knowbe4"
     },
     {
@@ -456,5 +469,5 @@
       "source": "knowbe4"
     }
   ],
-  "total_matched": 28
+  "total_matched": 29
 }
