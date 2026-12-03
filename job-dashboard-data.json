@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T03:35:27.460365+00:00",
+  "generated_at": "2026-12-03T03:07:09.773076+00:00",
   "keywords": [
     "marketing",
     "communications",
@@ -38,10 +38,16 @@
     },
     {
       "name": "tebra",
-      "found": 11,
-      "matched": 8,
+      "found": 12,
+      "matched": 9,
       "error": null,
       "jobs": [
+        {
+          "title": "Associate Risk Operations Analyst",
+          "location": "United States - Remote",
+          "url": "https://job-boards.greenhouse.io/tebra/jobs/4755953005",
+          "posted_date": "2026-12-02T16:22:04-05:00"
+        },
         {
           "title": "Data Engineer",
           "location": "United States - Remote",
@@ -82,7 +88,7 @@
           "title": "Senior Software Engineer",
           "location": "United States - Remote",
           "url": "https://job-boards.greenhouse.io/tebra/jobs/4759623005",
-          "posted_date": "2026-12-01T16:50:11-05:00"
+          "posted_date": "2026-12-02T19:17:20-05:00"
         },
         {
           "title": "Staff Software Engineer, AI Engineering",
@@ -202,27 +208,15 @@
     },
     {
       "name": "knowbe4",
-      "found": 53,
-      "matched": 8,
+      "found": 56,
+      "matched": 6,
       "error": null,
       "jobs": [
-        {
-          "title": "Compliance Summer Internship (Remote)",
-          "location": "Remote",
-          "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8926721002",
-          "posted_date": "2026-11-25T17:05:01-05:00"
-        },
         {
           "title": "HR Business Partner (Remote)",
           "location": "Remote",
           "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8801211002",
           "posted_date": "2026-12-01T13:54:34-05:00"
-        },
-        {
-          "title": "Sales Engineer (LATAM) (Remote)",
-          "location": "Remote",
-          "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8673949002",
-          "posted_date": "2026-11-25T17:05:01-05:00"
         },
         {
           "title": "Snr. Commissions Analyst (Remote)",
@@ -265,6 +259,13 @@
     }
   ],
   "jobs": [
+    {
+      "title": "Associate Risk Operations Analyst",
+      "location": "United States - Remote",
+      "url": "https://job-boards.greenhouse.io/tebra/jobs/4755953005",
+      "posted_date": "2026-12-02T16:22:04-05:00",
+      "source": "tebra"
+    },
     {
       "title": "Data Engineer",
       "location": "United States - Remote",
@@ -311,7 +312,7 @@
       "title": "Senior Software Engineer",
       "location": "United States - Remote",
       "url": "https://job-boards.greenhouse.io/tebra/jobs/4759623005",
-      "posted_date": "2026-12-01T16:50:11-05:00",
+      "posted_date": "2026-12-02T19:17:20-05:00",
       "source": "tebra"
     },
     {
@@ -413,24 +414,10 @@
       "source": "netdocuments"
     },
     {
-      "title": "Compliance Summer Internship (Remote)",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8926721002",
-      "posted_date": "2026-11-25T17:05:01-05:00",
-      "source": "knowbe4"
-    },
-    {
       "title": "HR Business Partner (Remote)",
       "location": "Remote",
       "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8801211002",
       "posted_date": "2026-12-01T13:54:34-05:00",
-      "source": "knowbe4"
-    },
-    {
-      "title": "Sales Engineer (LATAM) (Remote)",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8673949002",
-      "posted_date": "2026-11-25T17:05:01-05:00",
       "source": "knowbe4"
     },
     {
@@ -469,5 +456,5 @@
       "source": "knowbe4"
     }
   ],
-  "total_matched": 29
+  "total_matched": 28
 }
