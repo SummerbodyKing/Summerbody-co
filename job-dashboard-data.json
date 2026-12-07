@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T09:57:11.434293+00:00",
+  "generated_at": "2026-12-07T23:44:22.682499+00:00",
   "keywords": [
     "marketing",
     "communications",
@@ -75,7 +75,7 @@
     },
     {
       "name": "tebra",
-      "found": 12,
+      "found": 13,
       "matched": 9,
       "error": null,
       "jobs": [
@@ -144,8 +144,8 @@
     },
     {
       "name": "perfectserve",
-      "found": 6,
-      "matched": 6,
+      "found": 5,
+      "matched": 5,
       "error": null,
       "jobs": [
         {
@@ -177,12 +177,6 @@
           "location": "Remote",
           "url": "https://job-boards.greenhouse.io/perfectserve/jobs/6233242004",
           "posted_date": "2026-11-03T10:46:55-05:00"
-        },
-        {
-          "title": "Staff Data Engineer - US Remote",
-          "location": "Remote",
-          "url": "https://job-boards.greenhouse.io/perfectserve/jobs/6200382004",
-          "posted_date": "2026-09-24T16:23:27-04:00"
         }
       ]
     },
@@ -195,7 +189,7 @@
     },
     {
       "name": "netdocuments",
-      "found": 15,
+      "found": 14,
       "matched": 7,
       "error": null,
       "jobs": [
@@ -245,7 +239,7 @@
     },
     {
       "name": "knowbe4",
-      "found": 60,
+      "found": 62,
       "matched": 6,
       "error": null,
       "jobs": [
@@ -437,13 +431,6 @@
       "source": "perfectserve"
     },
     {
-      "title": "Staff Data Engineer - US Remote",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/perfectserve/jobs/6200382004",
-      "posted_date": "2026-09-24T16:23:27-04:00",
-      "source": "perfectserve"
-    },
-    {
       "title": "Account Executive, Public Sector",
       "location": "Remote - US",
       "url": "https://job-boards.greenhouse.io/netdocuments/jobs/5440218008",
@@ -535,5 +522,5 @@
       "source": "knowbe4"
     }
   ],
-  "total_matched": 34
+  "total_matched": 33
 }
