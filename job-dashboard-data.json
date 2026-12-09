@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:04:10.309890+00:00",
+  "generated_at": "2026-12-09T06:49:52.738931+00:00",
   "keywords": [
     "marketing",
     "communications",
@@ -201,8 +201,8 @@
     },
     {
       "name": "netdocuments",
-      "found": 15,
-      "matched": 8,
+      "found": 14,
+      "matched": 7,
       "error": null,
       "jobs": [
         {
@@ -216,12 +216,6 @@
           "location": "Lehi, Utah, United States; Remote - US",
           "url": "https://job-boards.greenhouse.io/netdocuments/jobs/5468057008",
           "posted_date": "2026-11-04T11:16:56-05:00"
-        },
-        {
-          "title": "Legal Engineer",
-          "location": "Lehi, Utah, United States; Remote - US",
-          "url": "https://job-boards.greenhouse.io/netdocuments/jobs/5434028008",
-          "posted_date": "2026-09-25T10:43:35-04:00"
         },
         {
           "title": "Principal Software Engineer",
@@ -477,13 +471,6 @@
       "source": "netdocuments"
     },
     {
-      "title": "Legal Engineer",
-      "location": "Lehi, Utah, United States; Remote - US",
-      "url": "https://job-boards.greenhouse.io/netdocuments/jobs/5434028008",
-      "posted_date": "2026-09-25T10:43:35-04:00",
-      "source": "netdocuments"
-    },
-    {
       "title": "Principal Software Engineer",
       "location": "Lehi, Utah, United States; Remote - US",
       "url": "https://job-boards.greenhouse.io/netdocuments/jobs/5419946008",
@@ -561,5 +548,5 @@
       "source": "knowbe4"
     }
   ],
-  "total_matched": 36
+  "total_matched": 35
 }
