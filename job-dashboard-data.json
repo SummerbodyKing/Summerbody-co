@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:30:38.392253+00:00",
+  "generated_at": "2026-12-11T03:50:49.477187+00:00",
   "keywords": [
     "marketing",
     "communications",
@@ -38,8 +38,8 @@
     },
     {
       "name": "tebra",
-      "found": 15,
-      "matched": 11,
+      "found": 13,
+      "matched": 9,
       "error": null,
       "jobs": [
         {
@@ -79,18 +79,6 @@
           "posted_date": "2026-11-16T12:54:14-05:00"
         },
         {
-          "title": "Sales Development Representative",
-          "location": "United States - Remote",
-          "url": "https://job-boards.greenhouse.io/tebra/jobs/4757086005",
-          "posted_date": "2026-11-19T18:00:02-05:00"
-        },
-        {
-          "title": "Senior Analytics Engineer",
-          "location": "United States - Remote",
-          "url": "https://job-boards.greenhouse.io/tebra/jobs/4749058005",
-          "posted_date": "2026-11-18T18:46:24-05:00"
-        },
-        {
           "title": "Senior Events Marketing Manager",
           "location": "United States - Remote",
           "url": "https://job-boards.greenhouse.io/tebra/jobs/4754088005",
@@ -119,8 +107,8 @@
     },
     {
       "name": "perfectserve",
-      "found": 5,
-      "matched": 5,
+      "found": 4,
+      "matched": 4,
       "error": null,
       "jobs": [
         {
@@ -128,12 +116,6 @@
           "location": "Remote",
           "url": "https://job-boards.greenhouse.io/perfectserve/jobs/6150021004",
           "posted_date": "2026-10-23T10:57:01-04:00"
-        },
-        {
-          "title": "Junior Accountant - US Remote",
-          "location": "Remote",
-          "url": "https://job-boards.greenhouse.io/perfectserve/jobs/6229405004",
-          "posted_date": "2026-11-10T12:22:55-05:00"
         },
         {
           "title": "Marketing Operations Manager - US Remote",
@@ -164,7 +146,7 @@
     },
     {
       "name": "netdocuments",
-      "found": 15,
+      "found": 12,
       "matched": 7,
       "error": null,
       "jobs": [
@@ -214,7 +196,7 @@
     },
     {
       "name": "knowbe4",
-      "found": 62,
+      "found": 61,
       "matched": 6,
       "error": null,
       "jobs": [
@@ -308,20 +290,6 @@
       "source": "tebra"
     },
     {
-      "title": "Sales Development Representative",
-      "location": "United States - Remote",
-      "url": "https://job-boards.greenhouse.io/tebra/jobs/4757086005",
-      "posted_date": "2026-11-19T18:00:02-05:00",
-      "source": "tebra"
-    },
-    {
-      "title": "Senior Analytics Engineer",
-      "location": "United States - Remote",
-      "url": "https://job-boards.greenhouse.io/tebra/jobs/4749058005",
-      "posted_date": "2026-11-18T18:46:24-05:00",
-      "source": "tebra"
-    },
-    {
       "title": "Senior Events Marketing Manager",
       "location": "United States - Remote",
       "url": "https://job-boards.greenhouse.io/tebra/jobs/4754088005",
@@ -347,13 +315,6 @@
       "location": "Remote",
       "url": "https://job-boards.greenhouse.io/perfectserve/jobs/6150021004",
       "posted_date": "2026-10-23T10:57:01-04:00",
-      "source": "perfectserve"
-    },
-    {
-      "title": "Junior Accountant - US Remote",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/perfectserve/jobs/6229405004",
-      "posted_date": "2026-11-10T12:22:55-05:00",
       "source": "perfectserve"
     },
     {
@@ -469,5 +430,5 @@
       "source": "knowbe4"
     }
   ],
-  "total_matched": 29
+  "total_matched": 26
 }
