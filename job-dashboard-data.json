@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:37:25.806284+00:00",
+  "generated_at": "2026-12-12T10:44:36.808381+00:00",
   "keywords": [
     "marketing",
     "communications",
@@ -24,10 +24,47 @@
   "targets": [
     {
       "name": "modmed",
-      "found": 0,
-      "matched": 0,
-      "error": "429 Client Error: Too Many Requests for url: https://modmed.wd501.myworkdayjobs.com/wday/cxs/modmed/ModMed12/jobs",
-      "jobs": []
+      "found": 40,
+      "matched": 6,
+      "error": null,
+      "jobs": [
+        {
+          "title": "Marketing Traffic and Project Specialist",
+          "location": "Boca Raton, FL",
+          "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Marketing-Traffic-and-Project-Specialist_R5287",
+          "posted_date": "Posted 22 Days Ago"
+        },
+        {
+          "title": "Customer Success Specialist",
+          "location": "Boca Raton, FL",
+          "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Customer-Success-Specialist_R5405",
+          "posted_date": "Posted 10 Days Ago"
+        },
+        {
+          "title": "Demand Generation Manager",
+          "location": "Boca Raton, FL",
+          "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Demand-Generation-Manager_R5376",
+          "posted_date": "Posted 18 Days Ago"
+        },
+        {
+          "title": "Senior Customer Success Manager",
+          "location": "Remote - USA",
+          "url": "https://modmed.wd501.myworkdayjobs.com/job/Remote---USA/Senior-Customer-Success-Manager_R5222-1",
+          "posted_date": "Posted 19 Days Ago"
+        },
+        {
+          "title": "Senior Director, Customer Success",
+          "location": "Remote - Virginia",
+          "url": "https://modmed.wd501.myworkdayjobs.com/job/Remote---Virginia/Senior-Director--Customer-Success_R5311",
+          "posted_date": "Posted 29 Days Ago"
+        },
+        {
+          "title": "Customer Success Manager, Strategic",
+          "location": "Remote - USA",
+          "url": "https://modmed.wd501.myworkdayjobs.com/job/Remote---USA/Customer-Success-Manager--Strategic_R4349",
+          "posted_date": "Posted 29 Days Ago"
+        }
+      ]
     },
     {
       "name": "ap-companies",
@@ -196,7 +233,7 @@
     },
     {
       "name": "knowbe4",
-      "found": 58,
+      "found": 57,
       "matched": 6,
       "error": null,
       "jobs": [
@@ -247,6 +284,48 @@
     }
   ],
   "jobs": [
+    {
+      "title": "Marketing Traffic and Project Specialist",
+      "location": "Boca Raton, FL",
+      "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Marketing-Traffic-and-Project-Specialist_R5287",
+      "posted_date": "Posted 22 Days Ago",
+      "source": "modmed"
+    },
+    {
+      "title": "Customer Success Specialist",
+      "location": "Boca Raton, FL",
+      "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Customer-Success-Specialist_R5405",
+      "posted_date": "Posted 10 Days Ago",
+      "source": "modmed"
+    },
+    {
+      "title": "Demand Generation Manager",
+      "location": "Boca Raton, FL",
+      "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Demand-Generation-Manager_R5376",
+      "posted_date": "Posted 18 Days Ago",
+      "source": "modmed"
+    },
+    {
+      "title": "Senior Customer Success Manager",
+      "location": "Remote - USA",
+      "url": "https://modmed.wd501.myworkdayjobs.com/job/Remote---USA/Senior-Customer-Success-Manager_R5222-1",
+      "posted_date": "Posted 19 Days Ago",
+      "source": "modmed"
+    },
+    {
+      "title": "Senior Director, Customer Success",
+      "location": "Remote - Virginia",
+      "url": "https://modmed.wd501.myworkdayjobs.com/job/Remote---Virginia/Senior-Director--Customer-Success_R5311",
+      "posted_date": "Posted 29 Days Ago",
+      "source": "modmed"
+    },
+    {
+      "title": "Customer Success Manager, Strategic",
+      "location": "Remote - USA",
+      "url": "https://modmed.wd501.myworkdayjobs.com/job/Remote---USA/Customer-Success-Manager--Strategic_R4349",
+      "posted_date": "Posted 29 Days Ago",
+      "source": "modmed"
+    },
     {
       "title": "Account Executive, Customer Growth",
       "location": "United States - Remote",
@@ -430,5 +509,5 @@
       "source": "knowbe4"
     }
   ],
-  "total_matched": 26
+  "total_matched": 32
 }
