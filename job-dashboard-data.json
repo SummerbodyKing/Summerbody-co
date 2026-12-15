@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T06:58:44.183569+00:00",
+  "generated_at": "2026-12-15T03:28:34.554586+00:00",
   "keywords": [
     "marketing",
     "communications",
@@ -32,37 +32,37 @@
           "title": "Marketing Traffic and Project Specialist",
           "location": "Boca Raton, FL",
           "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Marketing-Traffic-and-Project-Specialist_R5287",
-          "posted_date": "Posted 23 Days Ago"
+          "posted_date": "Posted 24 Days Ago"
         },
         {
           "title": "Customer Success Specialist",
           "location": "Boca Raton, FL",
           "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Customer-Success-Specialist_R5405",
-          "posted_date": "Posted 11 Days Ago"
+          "posted_date": "Posted 12 Days Ago"
         },
         {
           "title": "Demand Generation Manager",
           "location": "Boca Raton, FL",
           "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Demand-Generation-Manager_R5376",
-          "posted_date": "Posted 19 Days Ago"
+          "posted_date": "Posted 20 Days Ago"
         },
         {
           "title": "Senior Customer Success Manager",
           "location": "Remote - USA",
           "url": "https://modmed.wd501.myworkdayjobs.com/job/Remote---USA/Senior-Customer-Success-Manager_R5222-1",
-          "posted_date": "Posted 20 Days Ago"
+          "posted_date": "Posted 21 Days Ago"
         },
         {
           "title": "Senior Director, Customer Success",
           "location": "Remote - Virginia",
           "url": "https://modmed.wd501.myworkdayjobs.com/job/Remote---Virginia/Senior-Director--Customer-Success_R5311",
-          "posted_date": "Posted 30 Days Ago"
+          "posted_date": "Posted 30+ Days Ago"
         },
         {
           "title": "Customer Success Manager, Strategic",
           "location": "Remote - USA",
           "url": "https://modmed.wd501.myworkdayjobs.com/job/Remote---USA/Customer-Success-Manager--Strategic_R4349",
-          "posted_date": "Posted 30 Days Ago"
+          "posted_date": "Posted 30+ Days Ago"
         }
       ]
     },
@@ -75,7 +75,7 @@
     },
     {
       "name": "tebra",
-      "found": 13,
+      "found": 14,
       "matched": 9,
       "error": null,
       "jobs": [
@@ -183,16 +183,10 @@
     },
     {
       "name": "netdocuments",
-      "found": 12,
-      "matched": 7,
+      "found": 11,
+      "matched": 6,
       "error": null,
       "jobs": [
-        {
-          "title": "Account Executive, Public Sector",
-          "location": "Remote - US",
-          "url": "https://job-boards.greenhouse.io/netdocuments/jobs/5440218008",
-          "posted_date": "2026-10-30T08:55:58-04:00"
-        },
         {
           "title": "Content Strategist - AI Training",
           "location": "Lehi, Utah, United States; Remote - US",
@@ -288,42 +282,42 @@
       "title": "Marketing Traffic and Project Specialist",
       "location": "Boca Raton, FL",
       "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Marketing-Traffic-and-Project-Specialist_R5287",
-      "posted_date": "Posted 23 Days Ago",
+      "posted_date": "Posted 24 Days Ago",
       "source": "modmed"
     },
     {
       "title": "Customer Success Specialist",
       "location": "Boca Raton, FL",
       "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Customer-Success-Specialist_R5405",
-      "posted_date": "Posted 11 Days Ago",
+      "posted_date": "Posted 12 Days Ago",
       "source": "modmed"
     },
     {
       "title": "Demand Generation Manager",
       "location": "Boca Raton, FL",
       "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Demand-Generation-Manager_R5376",
-      "posted_date": "Posted 19 Days Ago",
+      "posted_date": "Posted 20 Days Ago",
       "source": "modmed"
     },
     {
       "title": "Senior Customer Success Manager",
       "location": "Remote - USA",
       "url": "https://modmed.wd501.myworkdayjobs.com/job/Remote---USA/Senior-Customer-Success-Manager_R5222-1",
-      "posted_date": "Posted 20 Days Ago",
+      "posted_date": "Posted 21 Days Ago",
       "source": "modmed"
     },
     {
       "title": "Senior Director, Customer Success",
       "location": "Remote - Virginia",
       "url": "https://modmed.wd501.myworkdayjobs.com/job/Remote---Virginia/Senior-Director--Customer-Success_R5311",
-      "posted_date": "Posted 30 Days Ago",
+      "posted_date": "Posted 30+ Days Ago",
       "source": "modmed"
     },
     {
       "title": "Customer Success Manager, Strategic",
       "location": "Remote - USA",
       "url": "https://modmed.wd501.myworkdayjobs.com/job/Remote---USA/Customer-Success-Manager--Strategic_R4349",
-      "posted_date": "Posted 30 Days Ago",
+      "posted_date": "Posted 30+ Days Ago",
       "source": "modmed"
     },
     {
@@ -418,13 +412,6 @@
       "source": "perfectserve"
     },
     {
-      "title": "Account Executive, Public Sector",
-      "location": "Remote - US",
-      "url": "https://job-boards.greenhouse.io/netdocuments/jobs/5440218008",
-      "posted_date": "2026-10-30T08:55:58-04:00",
-      "source": "netdocuments"
-    },
-    {
       "title": "Content Strategist - AI Training",
       "location": "Lehi, Utah, United States; Remote - US",
       "url": "https://job-boards.greenhouse.io/netdocuments/jobs/5468057008",
@@ -509,5 +496,5 @@
       "source": "knowbe4"
     }
   ],
-  "total_matched": 32
+  "total_matched": 31
 }
