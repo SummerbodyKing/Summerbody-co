@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T03:28:34.554586+00:00",
+  "generated_at": "2026-12-15T23:48:46.218963+00:00",
   "keywords": [
     "marketing",
     "communications",
@@ -25,32 +25,38 @@
     {
       "name": "modmed",
       "found": 40,
-      "matched": 6,
+      "matched": 7,
       "error": null,
       "jobs": [
         {
           "title": "Marketing Traffic and Project Specialist",
           "location": "Boca Raton, FL",
           "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Marketing-Traffic-and-Project-Specialist_R5287",
-          "posted_date": "Posted 24 Days Ago"
+          "posted_date": "Posted 25 Days Ago"
+        },
+        {
+          "title": "Senior Marketing Operations Business Partner",
+          "location": "Remote - USA",
+          "url": "https://modmed.wd501.myworkdayjobs.com/job/Remote---USA/Senior-Marketing-Operations-Business-Partner_R5412",
+          "posted_date": "Posted Today"
         },
         {
           "title": "Customer Success Specialist",
           "location": "Boca Raton, FL",
           "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Customer-Success-Specialist_R5405",
-          "posted_date": "Posted 12 Days Ago"
+          "posted_date": "Posted 13 Days Ago"
         },
         {
           "title": "Demand Generation Manager",
           "location": "Boca Raton, FL",
           "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Demand-Generation-Manager_R5376",
-          "posted_date": "Posted 20 Days Ago"
+          "posted_date": "Posted 21 Days Ago"
         },
         {
           "title": "Senior Customer Success Manager",
           "location": "Remote - USA",
           "url": "https://modmed.wd501.myworkdayjobs.com/job/Remote---USA/Senior-Customer-Success-Manager_R5222-1",
-          "posted_date": "Posted 21 Days Ago"
+          "posted_date": "Posted 22 Days Ago"
         },
         {
           "title": "Senior Director, Customer Success",
@@ -144,8 +150,8 @@
     },
     {
       "name": "perfectserve",
-      "found": 4,
-      "matched": 4,
+      "found": 6,
+      "matched": 6,
       "error": null,
       "jobs": [
         {
@@ -171,6 +177,18 @@
           "location": "Remote",
           "url": "https://job-boards.greenhouse.io/perfectserve/jobs/6233242004",
           "posted_date": "2026-11-03T10:46:55-05:00"
+        },
+        {
+          "title": "Shift Operations Coordinator - US Remote",
+          "location": "Remote",
+          "url": "https://job-boards.greenhouse.io/perfectserve/jobs/6293425004",
+          "posted_date": "2026-12-15T16:02:33-05:00"
+        },
+        {
+          "title": "Support Specialist - Tier 1 - US Remote",
+          "location": "Remote",
+          "url": "https://job-boards.greenhouse.io/perfectserve/jobs/6293522004",
+          "posted_date": "2026-12-15T16:00:31-05:00"
         }
       ]
     },
@@ -227,10 +245,22 @@
     },
     {
       "name": "knowbe4",
-      "found": 57,
-      "matched": 6,
+      "found": 58,
+      "matched": 8,
       "error": null,
       "jobs": [
+        {
+          "title": "Director, Web Strategy & Experience (Remote)",
+          "location": "Remote",
+          "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8986499002",
+          "posted_date": "2026-12-15T08:08:48-05:00"
+        },
+        {
+          "title": "Executive Assistant (Remote)",
+          "location": "Remote",
+          "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8986529002",
+          "posted_date": "2026-12-15T09:45:47-05:00"
+        },
         {
           "title": "HR Business Partner (Remote)",
           "location": "Remote",
@@ -282,28 +312,35 @@
       "title": "Marketing Traffic and Project Specialist",
       "location": "Boca Raton, FL",
       "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Marketing-Traffic-and-Project-Specialist_R5287",
-      "posted_date": "Posted 24 Days Ago",
+      "posted_date": "Posted 25 Days Ago",
+      "source": "modmed"
+    },
+    {
+      "title": "Senior Marketing Operations Business Partner",
+      "location": "Remote - USA",
+      "url": "https://modmed.wd501.myworkdayjobs.com/job/Remote---USA/Senior-Marketing-Operations-Business-Partner_R5412",
+      "posted_date": "Posted Today",
       "source": "modmed"
     },
     {
       "title": "Customer Success Specialist",
       "location": "Boca Raton, FL",
       "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Customer-Success-Specialist_R5405",
-      "posted_date": "Posted 12 Days Ago",
+      "posted_date": "Posted 13 Days Ago",
       "source": "modmed"
     },
     {
       "title": "Demand Generation Manager",
       "location": "Boca Raton, FL",
       "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Demand-Generation-Manager_R5376",
-      "posted_date": "Posted 20 Days Ago",
+      "posted_date": "Posted 21 Days Ago",
       "source": "modmed"
     },
     {
       "title": "Senior Customer Success Manager",
       "location": "Remote - USA",
       "url": "https://modmed.wd501.myworkdayjobs.com/job/Remote---USA/Senior-Customer-Success-Manager_R5222-1",
-      "posted_date": "Posted 21 Days Ago",
+      "posted_date": "Posted 22 Days Ago",
       "source": "modmed"
     },
     {
@@ -412,6 +449,20 @@
       "source": "perfectserve"
     },
     {
+      "title": "Shift Operations Coordinator - US Remote",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/perfectserve/jobs/6293425004",
+      "posted_date": "2026-12-15T16:02:33-05:00",
+      "source": "perfectserve"
+    },
+    {
+      "title": "Support Specialist - Tier 1 - US Remote",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/perfectserve/jobs/6293522004",
+      "posted_date": "2026-12-15T16:00:31-05:00",
+      "source": "perfectserve"
+    },
+    {
       "title": "Content Strategist - AI Training",
       "location": "Lehi, Utah, United States; Remote - US",
       "url": "https://job-boards.greenhouse.io/netdocuments/jobs/5468057008",
@@ -452,6 +503,20 @@
       "url": "https://job-boards.greenhouse.io/netdocuments/jobs/5479288008",
       "posted_date": "2026-11-24T16:12:16-05:00",
       "source": "netdocuments"
+    },
+    {
+      "title": "Director, Web Strategy & Experience (Remote)",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8986499002",
+      "posted_date": "2026-12-15T08:08:48-05:00",
+      "source": "knowbe4"
+    },
+    {
+      "title": "Executive Assistant (Remote)",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8986529002",
+      "posted_date": "2026-12-15T09:45:47-05:00",
+      "source": "knowbe4"
     },
     {
       "title": "HR Business Partner (Remote)",
@@ -496,5 +561,5 @@
       "source": "knowbe4"
     }
   ],
-  "total_matched": 31
+  "total_matched": 36
 }
