@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:58:24.311307+00:00",
+  "generated_at": "2026-12-17T19:40:18.989279+00:00",
   "keywords": [
     "marketing",
     "communications",
@@ -75,8 +75,8 @@
     },
     {
       "name": "tebra",
-      "found": 13,
-      "matched": 8,
+      "found": 14,
+      "matched": 9,
       "error": null,
       "jobs": [
         {
@@ -96,6 +96,12 @@
           "location": "United States - Remote",
           "url": "https://job-boards.greenhouse.io/tebra/jobs/4710332005",
           "posted_date": "2026-09-10T12:51:56-04:00"
+        },
+        {
+          "title": "Digital PR & Influencer Manager",
+          "location": "United States - Remote",
+          "url": "https://job-boards.greenhouse.io/tebra/jobs/4760513005",
+          "posted_date": "2026-12-17T13:47:03-05:00"
         },
         {
           "title": "Manager, GTM Engineering (TAM & Outbound)",
@@ -189,7 +195,7 @@
     },
     {
       "name": "netdocuments",
-      "found": 9,
+      "found": 10,
       "matched": 4,
       "error": null,
       "jobs": [
@@ -221,7 +227,7 @@
     },
     {
       "name": "knowbe4",
-      "found": 61,
+      "found": 62,
       "matched": 8,
       "error": null,
       "jobs": [
@@ -345,6 +351,13 @@
       "location": "United States - Remote",
       "url": "https://job-boards.greenhouse.io/tebra/jobs/4710332005",
       "posted_date": "2026-09-10T12:51:56-04:00",
+      "source": "tebra"
+    },
+    {
+      "title": "Digital PR & Influencer Manager",
+      "location": "United States - Remote",
+      "url": "https://job-boards.greenhouse.io/tebra/jobs/4760513005",
+      "posted_date": "2026-12-17T13:47:03-05:00",
       "source": "tebra"
     },
     {
@@ -509,5 +522,5 @@
       "source": "knowbe4"
     }
   ],
-  "total_matched": 32
+  "total_matched": 33
 }
