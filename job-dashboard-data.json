@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:25:27.582238+00:00",
+  "generated_at": "2026-12-17T01:36:41.103960+00:00",
   "keywords": [
     "marketing",
     "communications",
@@ -75,16 +75,10 @@
     },
     {
       "name": "tebra",
-      "found": 14,
-      "matched": 9,
+      "found": 13,
+      "matched": 8,
       "error": null,
       "jobs": [
-        {
-          "title": "Account Executive, Customer Growth",
-          "location": "United States - Remote",
-          "url": "https://job-boards.greenhouse.io/tebra/jobs/4761420005",
-          "posted_date": "2026-12-08T15:32:43-05:00"
-        },
         {
           "title": "AI Senior Forward Deployed Engineer",
           "location": "United States - Remote",
@@ -333,13 +327,6 @@
       "source": "modmed"
     },
     {
-      "title": "Account Executive, Customer Growth",
-      "location": "United States - Remote",
-      "url": "https://job-boards.greenhouse.io/tebra/jobs/4761420005",
-      "posted_date": "2026-12-08T15:32:43-05:00",
-      "source": "tebra"
-    },
-    {
       "title": "AI Senior Forward Deployed Engineer",
       "location": "United States - Remote",
       "url": "https://job-boards.greenhouse.io/tebra/jobs/4759321005",
@@ -522,5 +509,5 @@
       "source": "knowbe4"
     }
   ],
-  "total_matched": 33
+  "total_matched": 32
 }
