@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T15:40:44.298599+00:00",
+  "generated_at": "2026-12-18T20:25:42.182589+00:00",
   "keywords": [
     "marketing",
     "communications",
@@ -24,10 +24,47 @@
   "targets": [
     {
       "name": "modmed",
-      "found": 0,
-      "matched": 0,
-      "error": "429 Client Error: Too Many Requests for url: https://modmed.wd501.myworkdayjobs.com/wday/cxs/modmed/ModMed12/jobs",
-      "jobs": []
+      "found": 40,
+      "matched": 6,
+      "error": null,
+      "jobs": [
+        {
+          "title": "Marketing Traffic and Project Specialist",
+          "location": "Boca Raton, FL",
+          "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Marketing-Traffic-and-Project-Specialist_R5287",
+          "posted_date": "Posted 28 Days Ago"
+        },
+        {
+          "title": "Customer Success Specialist",
+          "location": "Boca Raton, FL",
+          "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Customer-Success-Specialist_R5405",
+          "posted_date": "Posted 16 Days Ago"
+        },
+        {
+          "title": "Demand Generation Manager",
+          "location": "Boca Raton, FL",
+          "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Demand-Generation-Manager_R5376",
+          "posted_date": "Posted 24 Days Ago"
+        },
+        {
+          "title": "Senior Customer Success Manager",
+          "location": "Remote - USA",
+          "url": "https://modmed.wd501.myworkdayjobs.com/job/Remote---USA/Senior-Customer-Success-Manager_R5222-1",
+          "posted_date": "Posted 25 Days Ago"
+        },
+        {
+          "title": "Senior Director, Customer Success",
+          "location": "Remote - Virginia",
+          "url": "https://modmed.wd501.myworkdayjobs.com/job/Remote---Virginia/Senior-Director--Customer-Success_R5311",
+          "posted_date": "Posted 30+ Days Ago"
+        },
+        {
+          "title": "Customer Success Manager, Strategic",
+          "location": "Remote - USA",
+          "url": "https://modmed.wd501.myworkdayjobs.com/job/Remote---USA/Customer-Success-Manager--Strategic_R4349",
+          "posted_date": "Posted 30+ Days Ago"
+        }
+      ]
     },
     {
       "name": "ap-companies",
@@ -107,8 +144,8 @@
     },
     {
       "name": "perfectserve",
-      "found": 6,
-      "matched": 6,
+      "found": 5,
+      "matched": 5,
       "error": null,
       "jobs": [
         {
@@ -118,22 +155,16 @@
           "posted_date": "2026-10-23T10:57:01-04:00"
         },
         {
-          "title": "Marketing Operations Manager - US Remote",
+          "title": "Senior Financial Analyst - US Remote",
           "location": "Remote",
-          "url": "https://job-boards.greenhouse.io/perfectserve/jobs/6242382004",
-          "posted_date": "2026-11-30T15:34:54-05:00"
+          "url": "https://job-boards.greenhouse.io/perfectserve/jobs/6298685004",
+          "posted_date": "2026-12-18T14:05:26-05:00"
         },
         {
           "title": "Senior Platform Engineer - US Remote",
           "location": "Remote",
           "url": "https://job-boards.greenhouse.io/perfectserve/jobs/6200434004",
           "posted_date": "2026-09-24T16:22:55-04:00"
-        },
-        {
-          "title": "Senior QA Engineer - US Remote",
-          "location": "Remote",
-          "url": "https://job-boards.greenhouse.io/perfectserve/jobs/6233242004",
-          "posted_date": "2026-11-03T10:46:55-05:00"
         },
         {
           "title": "Shift Operations Coordinator - US Remote",
@@ -158,10 +189,16 @@
     },
     {
       "name": "netdocuments",
-      "found": 10,
-      "matched": 4,
+      "found": 11,
+      "matched": 5,
       "error": null,
       "jobs": [
+        {
+          "title": "Director, ISV Partnerships",
+          "location": "Remote - US",
+          "url": "https://job-boards.greenhouse.io/netdocuments/jobs/5515242008",
+          "posted_date": "2026-12-18T14:34:41-05:00"
+        },
         {
           "title": "Principal Software Engineer",
           "location": "Lehi, Utah, United States; Remote - US",
@@ -190,10 +227,16 @@
     },
     {
       "name": "knowbe4",
-      "found": 61,
-      "matched": 8,
+      "found": 65,
+      "matched": 10,
       "error": null,
       "jobs": [
+        {
+          "title": "Director, Leadership Development (Remote)",
+          "location": "Remote",
+          "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8992481002",
+          "posted_date": "2026-12-18T11:37:11-05:00"
+        },
         {
           "title": "Director, Web Strategy & Experience (Remote)",
           "location": "Remote",
@@ -231,6 +274,12 @@
           "posted_date": "2026-11-25T17:05:01-05:00"
         },
         {
+          "title": "Snr. Talent Management Program Manager (Remote)",
+          "location": "Remote",
+          "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8992482002",
+          "posted_date": "2026-12-18T11:37:21-05:00"
+        },
+        {
           "title": "Staff Site Reliability Engineer (Remote)",
           "location": "Remote",
           "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8857004002",
@@ -253,6 +302,48 @@
     }
   ],
   "jobs": [
+    {
+      "title": "Marketing Traffic and Project Specialist",
+      "location": "Boca Raton, FL",
+      "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Marketing-Traffic-and-Project-Specialist_R5287",
+      "posted_date": "Posted 28 Days Ago",
+      "source": "modmed"
+    },
+    {
+      "title": "Customer Success Specialist",
+      "location": "Boca Raton, FL",
+      "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Customer-Success-Specialist_R5405",
+      "posted_date": "Posted 16 Days Ago",
+      "source": "modmed"
+    },
+    {
+      "title": "Demand Generation Manager",
+      "location": "Boca Raton, FL",
+      "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Demand-Generation-Manager_R5376",
+      "posted_date": "Posted 24 Days Ago",
+      "source": "modmed"
+    },
+    {
+      "title": "Senior Customer Success Manager",
+      "location": "Remote - USA",
+      "url": "https://modmed.wd501.myworkdayjobs.com/job/Remote---USA/Senior-Customer-Success-Manager_R5222-1",
+      "posted_date": "Posted 25 Days Ago",
+      "source": "modmed"
+    },
+    {
+      "title": "Senior Director, Customer Success",
+      "location": "Remote - Virginia",
+      "url": "https://modmed.wd501.myworkdayjobs.com/job/Remote---Virginia/Senior-Director--Customer-Success_R5311",
+      "posted_date": "Posted 30+ Days Ago",
+      "source": "modmed"
+    },
+    {
+      "title": "Customer Success Manager, Strategic",
+      "location": "Remote - USA",
+      "url": "https://modmed.wd501.myworkdayjobs.com/job/Remote---USA/Customer-Success-Manager--Strategic_R4349",
+      "posted_date": "Posted 30+ Days Ago",
+      "source": "modmed"
+    },
     {
       "title": "AI Senior Forward Deployed Engineer",
       "location": "United States - Remote",
@@ -324,10 +415,10 @@
       "source": "perfectserve"
     },
     {
-      "title": "Marketing Operations Manager - US Remote",
+      "title": "Senior Financial Analyst - US Remote",
       "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/perfectserve/jobs/6242382004",
-      "posted_date": "2026-11-30T15:34:54-05:00",
+      "url": "https://job-boards.greenhouse.io/perfectserve/jobs/6298685004",
+      "posted_date": "2026-12-18T14:05:26-05:00",
       "source": "perfectserve"
     },
     {
@@ -335,13 +426,6 @@
       "location": "Remote",
       "url": "https://job-boards.greenhouse.io/perfectserve/jobs/6200434004",
       "posted_date": "2026-09-24T16:22:55-04:00",
-      "source": "perfectserve"
-    },
-    {
-      "title": "Senior QA Engineer - US Remote",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/perfectserve/jobs/6233242004",
-      "posted_date": "2026-11-03T10:46:55-05:00",
       "source": "perfectserve"
     },
     {
@@ -357,6 +441,13 @@
       "url": "https://job-boards.greenhouse.io/perfectserve/jobs/6293522004",
       "posted_date": "2026-12-16T09:10:03-05:00",
       "source": "perfectserve"
+    },
+    {
+      "title": "Director, ISV Partnerships",
+      "location": "Remote - US",
+      "url": "https://job-boards.greenhouse.io/netdocuments/jobs/5515242008",
+      "posted_date": "2026-12-18T14:34:41-05:00",
+      "source": "netdocuments"
     },
     {
       "title": "Principal Software Engineer",
@@ -385,6 +476,13 @@
       "url": "https://job-boards.greenhouse.io/netdocuments/jobs/5398761008",
       "posted_date": "2026-12-07T19:12:02-05:00",
       "source": "netdocuments"
+    },
+    {
+      "title": "Director, Leadership Development (Remote)",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8992481002",
+      "posted_date": "2026-12-18T11:37:11-05:00",
+      "source": "knowbe4"
     },
     {
       "title": "Director, Web Strategy & Experience (Remote)",
@@ -429,6 +527,13 @@
       "source": "knowbe4"
     },
     {
+      "title": "Snr. Talent Management Program Manager (Remote)",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8992482002",
+      "posted_date": "2026-12-18T11:37:21-05:00",
+      "source": "knowbe4"
+    },
+    {
       "title": "Staff Site Reliability Engineer (Remote)",
       "location": "Remote",
       "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8857004002",
@@ -443,5 +548,5 @@
       "source": "knowbe4"
     }
   ],
-  "total_matched": 27
+  "total_matched": 35
 }
