@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T19:00:08.800349+00:00",
+  "generated_at": "2026-12-22T23:47:30.343572+00:00",
   "keywords": [
     "marketing",
     "communications",
@@ -38,8 +38,8 @@
     },
     {
       "name": "tebra",
-      "found": 12,
-      "matched": 9,
+      "found": 14,
+      "matched": 10,
       "error": null,
       "jobs": [
         {
@@ -83,6 +83,12 @@
           "location": "United States - Remote",
           "url": "https://job-boards.greenhouse.io/tebra/jobs/4754088005",
           "posted_date": "2026-11-24T16:41:11-05:00"
+        },
+        {
+          "title": "Senior Machine Learning Engineer",
+          "location": "United States - Remote",
+          "url": "https://job-boards.greenhouse.io/tebra/jobs/4764529005",
+          "posted_date": "2026-12-22T15:25:04-05:00"
         },
         {
           "title": "Senior Software Engineer",
@@ -130,10 +136,10 @@
           "posted_date": "2026-09-24T16:22:55-04:00"
         },
         {
-          "title": "Shift Operations Lead - US Remote",
+          "title": "Shift Operations Coordinator - US Remote",
           "location": "Remote",
           "url": "https://job-boards.greenhouse.io/perfectserve/jobs/6293425004",
-          "posted_date": "2026-12-21T14:33:28-05:00"
+          "posted_date": "2026-12-22T15:48:01-05:00"
         },
         {
           "title": "Support Specialist - Tier 1 - US Remote",
@@ -190,8 +196,8 @@
     },
     {
       "name": "knowbe4",
-      "found": 64,
-      "matched": 10,
+      "found": 63,
+      "matched": 9,
       "error": null,
       "jobs": [
         {
@@ -205,12 +211,6 @@
           "location": "Remote",
           "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8986499002",
           "posted_date": "2026-12-15T08:08:48-05:00"
-        },
-        {
-          "title": "Executive Assistant (Remote)",
-          "location": "Remote",
-          "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8986529002",
-          "posted_date": "2026-12-15T09:45:47-05:00"
         },
         {
           "title": "HR Business Partner (Remote)",
@@ -315,6 +315,13 @@
       "source": "tebra"
     },
     {
+      "title": "Senior Machine Learning Engineer",
+      "location": "United States - Remote",
+      "url": "https://job-boards.greenhouse.io/tebra/jobs/4764529005",
+      "posted_date": "2026-12-22T15:25:04-05:00",
+      "source": "tebra"
+    },
+    {
       "title": "Senior Software Engineer",
       "location": "United States - Remote",
       "url": "https://job-boards.greenhouse.io/tebra/jobs/4759623005",
@@ -350,10 +357,10 @@
       "source": "perfectserve"
     },
     {
-      "title": "Shift Operations Lead - US Remote",
+      "title": "Shift Operations Coordinator - US Remote",
       "location": "Remote",
       "url": "https://job-boards.greenhouse.io/perfectserve/jobs/6293425004",
-      "posted_date": "2026-12-21T14:33:28-05:00",
+      "posted_date": "2026-12-22T15:48:01-05:00",
       "source": "perfectserve"
     },
     {
@@ -410,13 +417,6 @@
       "location": "Remote",
       "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8986499002",
       "posted_date": "2026-12-15T08:08:48-05:00",
-      "source": "knowbe4"
-    },
-    {
-      "title": "Executive Assistant (Remote)",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8986529002",
-      "posted_date": "2026-12-15T09:45:47-05:00",
       "source": "knowbe4"
     },
     {
