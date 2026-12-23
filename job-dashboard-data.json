@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:47:30.343572+00:00",
+  "generated_at": "2026-12-23T05:35:49.672899+00:00",
   "keywords": [
     "marketing",
     "communications",
@@ -24,10 +24,29 @@
   "targets": [
     {
       "name": "modmed",
-      "found": 0,
-      "matched": 0,
-      "error": "429 Client Error: Too Many Requests for url: https://modmed.wd501.myworkdayjobs.com/wday/cxs/modmed/ModMed12/jobs",
-      "jobs": []
+      "found": 40,
+      "matched": 3,
+      "error": null,
+      "jobs": [
+        {
+          "title": "Marketing Traffic and Project Specialist",
+          "location": "Boca Raton, FL",
+          "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Marketing-Traffic-and-Project-Specialist_R5287",
+          "posted_date": "Posted 30+ Days Ago"
+        },
+        {
+          "title": "Customer Success Specialist",
+          "location": "Boca Raton, FL",
+          "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Customer-Success-Specialist_R5405",
+          "posted_date": "Posted 20 Days Ago"
+        },
+        {
+          "title": "Demand Generation Manager",
+          "location": "Boca Raton, FL",
+          "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Demand-Generation-Manager_R5376",
+          "posted_date": "Posted 28 Days Ago"
+        }
+      ]
     },
     {
       "name": "ap-companies",
@@ -266,6 +285,27 @@
   ],
   "jobs": [
     {
+      "title": "Marketing Traffic and Project Specialist",
+      "location": "Boca Raton, FL",
+      "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Marketing-Traffic-and-Project-Specialist_R5287",
+      "posted_date": "Posted 30+ Days Ago",
+      "source": "modmed"
+    },
+    {
+      "title": "Customer Success Specialist",
+      "location": "Boca Raton, FL",
+      "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Customer-Success-Specialist_R5405",
+      "posted_date": "Posted 20 Days Ago",
+      "source": "modmed"
+    },
+    {
+      "title": "Demand Generation Manager",
+      "location": "Boca Raton, FL",
+      "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Demand-Generation-Manager_R5376",
+      "posted_date": "Posted 28 Days Ago",
+      "source": "modmed"
+    },
+    {
       "title": "AI Senior Forward Deployed Engineer",
       "location": "United States - Remote",
       "url": "https://job-boards.greenhouse.io/tebra/jobs/4759321005",
@@ -469,5 +509,5 @@
       "source": "knowbe4"
     }
   ],
-  "total_matched": 29
+  "total_matched": 32
 }
