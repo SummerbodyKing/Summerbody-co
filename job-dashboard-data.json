@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:41:03.518802+00:00",
+  "generated_at": "2026-12-23T19:30:29.174301+00:00",
   "keywords": [
     "marketing",
     "communications",
@@ -25,7 +25,7 @@
     {
       "name": "modmed",
       "found": 40,
-      "matched": 3,
+      "matched": 2,
       "error": null,
       "jobs": [
         {
@@ -39,12 +39,6 @@
           "location": "Boca Raton, FL",
           "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Customer-Success-Specialist_R5405",
           "posted_date": "Posted 21 Days Ago"
-        },
-        {
-          "title": "Demand Generation Manager",
-          "location": "Boca Raton, FL",
-          "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Demand-Generation-Manager_R5376",
-          "posted_date": "Posted 29 Days Ago"
         }
       ]
     },
@@ -215,7 +209,7 @@
     },
     {
       "name": "knowbe4",
-      "found": 64,
+      "found": 71,
       "matched": 9,
       "error": null,
       "jobs": [
@@ -296,13 +290,6 @@
       "location": "Boca Raton, FL",
       "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Customer-Success-Specialist_R5405",
       "posted_date": "Posted 21 Days Ago",
-      "source": "modmed"
-    },
-    {
-      "title": "Demand Generation Manager",
-      "location": "Boca Raton, FL",
-      "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Demand-Generation-Manager_R5376",
-      "posted_date": "Posted 29 Days Ago",
       "source": "modmed"
     },
     {
@@ -509,5 +496,5 @@
       "source": "knowbe4"
     }
   ],
-  "total_matched": 32
+  "total_matched": 31
 }
