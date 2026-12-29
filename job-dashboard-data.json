@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:11:28.139854+00:00",
+  "generated_at": "2026-12-29T20:11:01.756968+00:00",
   "keywords": [
     "marketing",
     "communications",
@@ -24,23 +24,10 @@
   "targets": [
     {
       "name": "modmed",
-      "found": 40,
-      "matched": 2,
-      "error": null,
-      "jobs": [
-        {
-          "title": "Marketing Traffic and Project Specialist",
-          "location": "Boca Raton, FL",
-          "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Marketing-Traffic-and-Project-Specialist_R5287",
-          "posted_date": "Posted 30+ Days Ago"
-        },
-        {
-          "title": "Customer Success Specialist",
-          "location": "Boca Raton, FL",
-          "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Customer-Success-Specialist_R5405",
-          "posted_date": "Posted 27 Days Ago"
-        }
-      ]
+      "found": 0,
+      "matched": 0,
+      "error": "429 Client Error: Too Many Requests for url: https://modmed.wd501.myworkdayjobs.com/wday/cxs/modmed/ModMed12/jobs",
+      "jobs": []
     },
     {
       "name": "ap-companies",
@@ -51,8 +38,8 @@
     },
     {
       "name": "tebra",
-      "found": 14,
-      "matched": 10,
+      "found": 13,
+      "matched": 9,
       "error": null,
       "jobs": [
         {
@@ -92,12 +79,6 @@
           "posted_date": "2026-11-16T12:54:14-05:00"
         },
         {
-          "title": "Senior Events Marketing Manager",
-          "location": "United States - Remote",
-          "url": "https://job-boards.greenhouse.io/tebra/jobs/4754088005",
-          "posted_date": "2026-11-24T16:41:11-05:00"
-        },
-        {
           "title": "Senior Machine Learning Engineer",
           "location": "United States - Remote",
           "url": "https://job-boards.greenhouse.io/tebra/jobs/4764529005",
@@ -126,10 +107,16 @@
     },
     {
       "name": "perfectserve",
-      "found": 5,
-      "matched": 5,
+      "found": 6,
+      "matched": 6,
       "error": null,
       "jobs": [
+        {
+          "title": "ABM and Field Marketing Specialist  - US Remote",
+          "location": "Remote",
+          "url": "https://job-boards.greenhouse.io/perfectserve/jobs/6144267004",
+          "posted_date": "2026-12-29T08:32:32-05:00"
+        },
         {
           "title": "Customer Success Advisor - US Remote",
           "location": "Remote",
@@ -209,7 +196,7 @@
     },
     {
       "name": "knowbe4",
-      "found": 73,
+      "found": 82,
       "matched": 9,
       "error": null,
       "jobs": [
@@ -279,20 +266,6 @@
   ],
   "jobs": [
     {
-      "title": "Marketing Traffic and Project Specialist",
-      "location": "Boca Raton, FL",
-      "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Marketing-Traffic-and-Project-Specialist_R5287",
-      "posted_date": "Posted 30+ Days Ago",
-      "source": "modmed"
-    },
-    {
-      "title": "Customer Success Specialist",
-      "location": "Boca Raton, FL",
-      "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Customer-Success-Specialist_R5405",
-      "posted_date": "Posted 27 Days Ago",
-      "source": "modmed"
-    },
-    {
       "title": "AI Senior Forward Deployed Engineer",
       "location": "United States - Remote",
       "url": "https://job-boards.greenhouse.io/tebra/jobs/4759321005",
@@ -335,13 +308,6 @@
       "source": "tebra"
     },
     {
-      "title": "Senior Events Marketing Manager",
-      "location": "United States - Remote",
-      "url": "https://job-boards.greenhouse.io/tebra/jobs/4754088005",
-      "posted_date": "2026-11-24T16:41:11-05:00",
-      "source": "tebra"
-    },
-    {
       "title": "Senior Machine Learning Engineer",
       "location": "United States - Remote",
       "url": "https://job-boards.greenhouse.io/tebra/jobs/4764529005",
@@ -361,6 +327,13 @@
       "url": "https://job-boards.greenhouse.io/tebra/jobs/4666555005",
       "posted_date": "2026-09-10T12:51:56-04:00",
       "source": "tebra"
+    },
+    {
+      "title": "ABM and Field Marketing Specialist  - US Remote",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/perfectserve/jobs/6144267004",
+      "posted_date": "2026-12-29T08:32:32-05:00",
+      "source": "perfectserve"
     },
     {
       "title": "Customer Success Advisor - US Remote",
@@ -496,5 +469,5 @@
       "source": "knowbe4"
     }
   ],
-  "total_matched": 31
+  "total_matched": 29
 }
