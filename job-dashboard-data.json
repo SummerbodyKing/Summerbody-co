@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T08:39:08.823766+00:00",
+  "generated_at": "2026-12-30T19:08:59.208525+00:00",
   "keywords": [
     "marketing",
     "communications",
@@ -50,9 +50,9 @@
     },
     {
       "name": "ap-companies",
-      "found": 0,
+      "found": 1,
       "matched": 0,
-      "error": "robots",
+      "error": null,
       "jobs": []
     },
     {
@@ -215,7 +215,7 @@
     },
     {
       "name": "knowbe4",
-      "found": 82,
+      "found": 81,
       "matched": 9,
       "error": null,
       "jobs": [
