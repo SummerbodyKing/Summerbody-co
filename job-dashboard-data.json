@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:08:59.208525+00:00",
+  "generated_at": "2026-12-30T22:28:55.584465+00:00",
   "keywords": [
     "marketing",
     "communications",
@@ -126,8 +126,8 @@
     },
     {
       "name": "perfectserve",
-      "found": 6,
-      "matched": 6,
+      "found": 7,
+      "matched": 7,
       "error": null,
       "jobs": [
         {
@@ -141,6 +141,12 @@
           "location": "Remote",
           "url": "https://job-boards.greenhouse.io/perfectserve/jobs/6150021004",
           "posted_date": "2026-10-23T10:57:01-04:00"
+        },
+        {
+          "title": "Senior Financial Analyst - Canada Remote",
+          "location": "Remote",
+          "url": "https://job-boards.greenhouse.io/perfectserve/jobs/6309962004",
+          "posted_date": "2026-12-30T14:47:33-05:00"
         },
         {
           "title": "Senior Financial Analyst - US Remote",
@@ -215,7 +221,7 @@
     },
     {
       "name": "knowbe4",
-      "found": 81,
+      "found": 80,
       "matched": 9,
       "error": null,
       "jobs": [
@@ -383,6 +389,13 @@
       "source": "perfectserve"
     },
     {
+      "title": "Senior Financial Analyst - Canada Remote",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/perfectserve/jobs/6309962004",
+      "posted_date": "2026-12-30T14:47:33-05:00",
+      "source": "perfectserve"
+    },
+    {
       "title": "Senior Financial Analyst - US Remote",
       "location": "Remote",
       "url": "https://job-boards.greenhouse.io/perfectserve/jobs/6298685004",
@@ -509,5 +522,5 @@
       "source": "knowbe4"
     }
   ],
-  "total_matched": 32
+  "total_matched": 33
 }
