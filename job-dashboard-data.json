@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:17:04.166725+00:00",
+  "generated_at": "2026-12-31T18:53:58.453672+00:00",
   "keywords": [
     "marketing",
     "communications",
@@ -24,10 +24,29 @@
   "targets": [
     {
       "name": "modmed",
-      "found": 0,
-      "matched": 0,
-      "error": "429 Client Error: Too Many Requests for url: https://modmed.wd501.myworkdayjobs.com/wday/cxs/modmed/ModMed12/jobs",
-      "jobs": []
+      "found": 40,
+      "matched": 3,
+      "error": null,
+      "jobs": [
+        {
+          "title": "Marketing Traffic and Project Specialist",
+          "location": "Boca Raton, FL",
+          "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Marketing-Traffic-and-Project-Specialist_R5287",
+          "posted_date": "Posted 30+ Days Ago"
+        },
+        {
+          "title": "Vice President, Customer Success",
+          "location": "Remote - USA",
+          "url": "https://modmed.wd501.myworkdayjobs.com/job/Remote---USA/Vice-President--Customer-Success_R5414",
+          "posted_date": "Posted 2 Days Ago"
+        },
+        {
+          "title": "Customer Success Specialist",
+          "location": "Boca Raton, FL",
+          "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Customer-Success-Specialist_R5405",
+          "posted_date": "Posted 29 Days Ago"
+        }
+      ]
     },
     {
       "name": "ap-companies",
@@ -202,8 +221,8 @@
     },
     {
       "name": "knowbe4",
-      "found": 80,
-      "matched": 9,
+      "found": 81,
+      "matched": 10,
       "error": null,
       "jobs": [
         {
@@ -255,6 +274,12 @@
           "posted_date": "2026-11-25T17:05:01-05:00"
         },
         {
+          "title": "VP, Customer Success Operations",
+          "location": "Remote",
+          "url": "https://job-boards.greenhouse.io/knowbe4/jobs/9004496002",
+          "posted_date": "2026-12-31T13:13:53-05:00"
+        },
+        {
           "title": "VP Global Total Rewards and Analytics (Remote)",
           "location": "Remote",
           "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8957185002",
@@ -271,6 +296,27 @@
     }
   ],
   "jobs": [
+    {
+      "title": "Marketing Traffic and Project Specialist",
+      "location": "Boca Raton, FL",
+      "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Marketing-Traffic-and-Project-Specialist_R5287",
+      "posted_date": "Posted 30+ Days Ago",
+      "source": "modmed"
+    },
+    {
+      "title": "Vice President, Customer Success",
+      "location": "Remote - USA",
+      "url": "https://modmed.wd501.myworkdayjobs.com/job/Remote---USA/Vice-President--Customer-Success_R5414",
+      "posted_date": "Posted 2 Days Ago",
+      "source": "modmed"
+    },
+    {
+      "title": "Customer Success Specialist",
+      "location": "Boca Raton, FL",
+      "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Customer-Success-Specialist_R5405",
+      "posted_date": "Posted 29 Days Ago",
+      "source": "modmed"
+    },
     {
       "title": "AI Senior Forward Deployed Engineer",
       "location": "United States - Remote",
@@ -475,6 +521,13 @@
       "source": "knowbe4"
     },
     {
+      "title": "VP, Customer Success Operations",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/knowbe4/jobs/9004496002",
+      "posted_date": "2026-12-31T13:13:53-05:00",
+      "source": "knowbe4"
+    },
+    {
       "title": "VP Global Total Rewards and Analytics (Remote)",
       "location": "Remote",
       "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8957185002",
@@ -482,5 +535,5 @@
       "source": "knowbe4"
     }
   ],
-  "total_matched": 30
+  "total_matched": 34
 }
