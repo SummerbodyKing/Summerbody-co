@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T10:04:37.792281+00:00",
+  "generated_at": "2027-01-02T16:58:11.403568+00:00",
   "keywords": [
     "marketing",
     "communications",
@@ -24,35 +24,16 @@
   "targets": [
     {
       "name": "modmed",
-      "found": 40,
-      "matched": 3,
-      "error": null,
-      "jobs": [
-        {
-          "title": "Marketing Traffic and Project Specialist",
-          "location": "Boca Raton, FL",
-          "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Marketing-Traffic-and-Project-Specialist_R5287",
-          "posted_date": "Posted 30+ Days Ago"
-        },
-        {
-          "title": "Vice President, Customer Success",
-          "location": "Remote - USA",
-          "url": "https://modmed.wd501.myworkdayjobs.com/job/Remote---USA/Vice-President--Customer-Success_R5414",
-          "posted_date": "Posted 4 Days Ago"
-        },
-        {
-          "title": "Customer Success Specialist",
-          "location": "Boca Raton, FL",
-          "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Customer-Success-Specialist_R5405",
-          "posted_date": "Posted 30+ Days Ago"
-        }
-      ]
+      "found": 0,
+      "matched": 0,
+      "error": "429 Client Error: Too Many Requests for url: https://modmed.wd501.myworkdayjobs.com/wday/cxs/modmed/ModMed12/jobs",
+      "jobs": []
     },
     {
       "name": "ap-companies",
-      "found": 0,
+      "found": 1,
       "matched": 0,
-      "error": "robots",
+      "error": null,
       "jobs": []
     },
     {
@@ -297,27 +278,6 @@
   ],
   "jobs": [
     {
-      "title": "Marketing Traffic and Project Specialist",
-      "location": "Boca Raton, FL",
-      "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Marketing-Traffic-and-Project-Specialist_R5287",
-      "posted_date": "Posted 30+ Days Ago",
-      "source": "modmed"
-    },
-    {
-      "title": "Vice President, Customer Success",
-      "location": "Remote - USA",
-      "url": "https://modmed.wd501.myworkdayjobs.com/job/Remote---USA/Vice-President--Customer-Success_R5414",
-      "posted_date": "Posted 4 Days Ago",
-      "source": "modmed"
-    },
-    {
-      "title": "Customer Success Specialist",
-      "location": "Boca Raton, FL",
-      "url": "https://modmed.wd501.myworkdayjobs.com/job/Boca-Raton-FL/Customer-Success-Specialist_R5405",
-      "posted_date": "Posted 30+ Days Ago",
-      "source": "modmed"
-    },
-    {
       "title": "AI Senior Forward Deployed Engineer",
       "location": "United States - Remote",
       "url": "https://job-boards.greenhouse.io/tebra/jobs/4759321005",
@@ -535,5 +495,5 @@
       "source": "knowbe4"
     }
   ],
-  "total_matched": 34
+  "total_matched": 31
 }
